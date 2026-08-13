@@ -9,7 +9,7 @@ import DeviceList from './components/DeviceList.jsx'
 import DeviceDetail from './components/DeviceDetail.jsx'
 
 
-const DEFAULT_FILTERS = { query: '', status: 'all', site: 'all', sort: 'health' }
+const DEFAULT_FILTERS = { query: '', status: 'all', site: 'all', sort: 'all' }
 
 export default function App() {
   // The only two pieces of state in the whole app.
